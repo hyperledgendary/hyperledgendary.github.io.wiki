@@ -1,6 +1,31 @@
-Attempting to figure out how to do stuff with Java chaincode on Fabric v2. Don't try this at home!
+Attempting to figure out how to do stuff with Java chaincode on Fabric. Don't try this at home!
 
 The following is based on Java chaincode generated using [generator-fabric](https://www.npmjs.com/package/generator-fabric) running in a [fabric-devenv](https://github.com/hyperledgendary/fabric-devenv) Vagrant environment.
+
+v1.4???
+
+```
+CORE_PEER_ADDRESS=0.0.0.0:7051 \
+CORE_PEER_LOCALMSPID=Org1MSP \
+CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp \
+peer chaincode install -l java -n mycc -v v1 -p <path_to_chaincode>
+```
+
+```
+CORE_PEER_ADDRESS=0.0.0.0:7051 \
+CORE_PEER_LOCALMSPID=Org1MSP \
+CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp \
+peer chaincode instantiate -o 0.0.0.0:7050 -C mychannel -n mycc  -v v1 -c '{"Args":[]}' -P 'OR ("Org1MSP.member")'
+```
+
+```
+CORE_PEER_ADDRESS=0.0.0.0:7051 \
+CORE_PEER_LOCALMSPID=Org1MSP \
+CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp \
+peer chaincode invoke -n mycc -c '{"Args":["CreateAsset", "1"]}' -C mychannel -o 127.0.0.1:7050
+```
+
+v2???
 
 ```
 docker exec -it cli bash
