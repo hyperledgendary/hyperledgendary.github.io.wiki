@@ -4,6 +4,10 @@
 - [katopz](https://github.com/katopz/awesome-hyperledger-fabric)
 - [wearetheledger](https://github.com/wearetheledger/awesome-hyperledger-fabric)
 
+# Community
+
+- [Maintainer meetings](https://wiki.hyperledger.org/display/fabric/Maintainer+Meetings)
+
 # Documentation
 
 - [Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/)
