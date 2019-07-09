@@ -12,6 +12,8 @@
 
 - [Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/)
 
+# Java
+
 ## JavaDoc
 
 Unfortunately these are all pretty ad hoc. It would be nice to have [all the Fabric JavaDoc in one place](https://hyperledgendary.github.io/fabric-api-javadoc/) eventually.
@@ -20,11 +22,27 @@ Unfortunately these are all pretty ad hoc. It would be nice to have [all the Fab
 - [fabric-gateway-java](https://fabric-gateway-java.github.io/)
 - [fabric-sdk-java](https://fabric-sdk-java.github.io/)
 
+## Repositories
+
+Released versions should all be on the sonatype central repository:
+
+- [fabric-chaincode-shim](https://search.maven.org/artifact/org.hyperledger.fabric-chaincode-java/fabric-chaincode-shim/2.0.0-alpha/jar)
+- [fabric-sdk-java](https://search.maven.org/artifact/org.hyperledger.fabric-sdk-java/fabric-sdk-java/1.4.4/jar)
+
+Snapshots should all be on the Hyperledger nexus repository, but they aren't all there/working yet:
+
+- [fabric-chaincode-java](https://nexus.hyperledger.org/content/repositories/snapshots/org/hyperledger/fabric-chaincode-java/fabric-chaincode-shim/)
+- [fabric-gateway-java](https://nexus.hyperledger.org/content/repositories/snapshots/org/hyperledger/fabric-gateway-java/fabric-gateway-java/) (broken?)
+- [fabric-sdk-java](https://oss.sonatype.org/content/repositories/snapshots/org/hyperledger/fabric-sdk-java/fabric-sdk-java/) (oss.sonatype)
+
+# Examples
+
+- [Ampretia Fabric examples](https://github.com/ampretia/fabric-application-examples)
+
+# NodeJS
+
 ## JSDoc
 
 - [fabric-chaincode-node](https://fabric-shim.github.io/)
 - [fabric-sdk-node](https://fabric-sdk-node.github.io/)
 
-# Examples
-
-- [Ampretia Fabric examples](https://github.com/ampretia/fabric-application-examples)
