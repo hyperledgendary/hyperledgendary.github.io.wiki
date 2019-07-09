@@ -27,6 +27,7 @@ Unfortunately these are all pretty ad hoc. It would be nice to have [all the Fab
 Released versions should all be on the sonatype central repository:
 
 - [fabric-chaincode-shim](https://search.maven.org/artifact/org.hyperledger.fabric-chaincode-java/fabric-chaincode-shim/2.0.0-alpha/jar)
+- fabric-gateway-java (not yet released)
 - [fabric-sdk-java](https://search.maven.org/artifact/org.hyperledger.fabric-sdk-java/fabric-sdk-java/1.4.4/jar)
 
 Snapshots should all be on the Hyperledger nexus repository, but they aren't all there/working yet:
