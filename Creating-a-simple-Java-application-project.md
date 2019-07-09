@@ -20,3 +20,7 @@ Add the following repository (only required for snapshots)
         url 'https://nexus.hyperledger.org/content/repositories/snapshots/'
     }
 ```
+
+Run a build to see if the dependencies can be found.
+
+Weep.
