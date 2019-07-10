@@ -24,3 +24,12 @@ Add the following repository (only required for snapshots)
 Run a build to see if the dependencies can be found.
 
 Weep.
+
+Attempt to build the gateway yourself...
+
+```
+git clone https://github.com/hyperledger/fabric-gateway-java.git
+cd fabric-gateway-java
+mvn install -DskipTests
+```
+
