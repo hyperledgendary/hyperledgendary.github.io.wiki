@@ -13,7 +13,7 @@ Add the following dependencies to _build.gradle_
     implementation 'org.hyperledger.fabric-sdk-java:fabric-sdk-java:2.0.0-SNAPSHOT'
 ```
 
-Add the following repository (only required for snapshots)
+Add the following repository to _build.gradle_ (only required for snapshots)
 
 ```
     maven {
@@ -33,3 +33,8 @@ cd fabric-gateway-java
 mvn install -DskipTests
 ```
 
+Add the following repository to _build.gradle_
+
+```
+    mavenLocal()
+```
