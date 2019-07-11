@@ -42,3 +42,5 @@ Add the following repository to _build.gradle_
 Write a simple client app based on the sample in the gateway readme. For example, [Sample.java](https://github.com/hyperledgendary/simple-fabric-client-java/blob/master/src/main/java/org/example/fabric/client/Sample.java)
 
 Need a [connection profile](https://hyperledger-fabric.readthedocs.io/en/release-1.4/developapps/connectionprofile.html). Apparently this is not particularly straightforward, or documented anywhere; a profile exported from the vscode extension won't work, but may provide a useful starting point.
+
+"A static connection profile is normally created by an administrator who understands the network topology in detail." ...oh. Bother.
