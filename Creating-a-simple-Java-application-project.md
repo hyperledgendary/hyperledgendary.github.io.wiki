@@ -6,11 +6,10 @@ Notes:
 
 Run `gradle init --type java-library` in a suitable directory, e.g. _simple-fabric-client-java_
 
-Add the following dependencies to _build.gradle_
+Add the following dependency to _build.gradle_
 
 ```
     implementation 'org.hyperledger.fabric-gateway-java:fabric-gateway-java:1.4.0-SNAPSHOT'
-    implementation 'org.hyperledger.fabric-sdk-java:fabric-sdk-java:2.0.0-SNAPSHOT'
 ```
 
 Add the following repository to _build.gradle_ (only required for snapshots)
