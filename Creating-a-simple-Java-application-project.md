@@ -12,11 +12,15 @@ Add the following dependency to _build.gradle_
     implementation 'org.hyperledger.fabric-gateway-java:fabric-gateway-java:1.4.0-SNAPSHOT'
 ```
 
-Add the following repository to _build.gradle_ (only required for snapshots)
+Add the following repositories to _build.gradle_ (only required for snapshots)
 
 ```
     maven {
         url 'https://nexus.hyperledger.org/content/repositories/snapshots/'
+    }
+
+    maven {
+        url 'https://oss.sonatype.org/content/repositories/snapshots/'
     }
 ```
 
