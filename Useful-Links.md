@@ -1,3 +1,7 @@
+# Articles
+
+- [Demo of Multi-Channel Network in Hyperledger Fabric](https://medium.com/@kctheservant/demo-of-multi-channel-network-in-hyperledger-fabric-640f7158e2d3) inc. anchor peers
+
 # Awesome lists
 
 - [ampretia](https://github.com/ampretia/awesome-hlfabric-development)
