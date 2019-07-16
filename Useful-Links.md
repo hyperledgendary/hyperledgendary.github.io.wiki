@@ -37,7 +37,7 @@ Released versions should all be on the sonatype central repository:
 Snapshots should all be on the Hyperledger nexus repository, but they aren't all there/working yet:
 
 - [fabric-chaincode-java](https://nexus.hyperledger.org/content/repositories/snapshots/org/hyperledger/fabric-chaincode-java/fabric-chaincode-shim/)
-- [fabric-gateway-java](https://nexus.hyperledger.org/content/repositories/snapshots/org/hyperledger/fabric-gateway-java/fabric-gateway-java/) (broken?)
+- [fabric-gateway-java](https://nexus.hyperledger.org/content/repositories/snapshots/org/hyperledger/fabric-gateway-java/fabric-gateway-java/)
 - [fabric-sdk-java](https://oss.sonatype.org/content/repositories/snapshots/org/hyperledger/fabric-sdk-java/fabric-sdk-java/) (oss.sonatype)
 
 # Examples
