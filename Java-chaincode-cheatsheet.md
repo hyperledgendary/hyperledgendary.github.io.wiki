@@ -5,6 +5,12 @@ The following is based on Java chaincode generated using [generator-fabric](http
 v1.4???
 
 ```
+export CORE_PEER_ADDRESS=0.0.0.0:7051
+export CORE_PEER_LOCALMSPID=Org1MSP
+export CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp
+```
+
+```
 CORE_PEER_ADDRESS=0.0.0.0:7051 \
 CORE_PEER_LOCALMSPID=Org1MSP \
 CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp \
