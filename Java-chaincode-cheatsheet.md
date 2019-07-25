@@ -11,23 +11,16 @@ export CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrga
 ```
 
 ```
-CORE_PEER_ADDRESS=0.0.0.0:7051 \
-CORE_PEER_LOCALMSPID=Org1MSP \
-CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp \
 peer chaincode install -l java -n mycc -v v1 -p <path_to_chaincode>
 ```
 
 ```
-CORE_PEER_ADDRESS=0.0.0.0:7051 \
-CORE_PEER_LOCALMSPID=Org1MSP \
-CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp \
 peer chaincode instantiate -o 0.0.0.0:7050 -C mychannel -c '{"Args":[]}' -P 'OR ("Org1MSP.member")' -n mycc  -v v1
 ```
 
+With private data config: `--collections-config <path_to_config>`
+
 ```
-CORE_PEER_ADDRESS=0.0.0.0:7051 \
-CORE_PEER_LOCALMSPID=Org1MSP \
-CORE_PEER_MSPCONFIGPATH=/home/vagrant/test-network/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp \
 peer chaincode invoke -C mychannel -o 127.0.0.1:7050 -n mycc -c '{"Args":["CreateAsset", "1"]}'
 ```
 
