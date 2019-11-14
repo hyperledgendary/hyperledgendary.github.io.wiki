@@ -23,7 +23,8 @@
 
 Unfortunately these are all pretty ad hoc. It would be nice to have [all the Fabric JavaDoc in one place](https://hyperledgendary.github.io/fabric-api-javadoc/) eventually.
 
-- [fabric-chaincode-java](https://fabric-chaincode-java.github.io/)
+- [fabric-chaincode-java](https://hyperledger.github.io/fabric-chaincode-java/) **new**
+   - [fabric-chaincode-java](https://fabric-chaincode-java.github.io/) *old*
 - [fabric-gateway-java](https://fabric-gateway-java.github.io/)
 - [fabric-sdk-java](https://fabric-sdk-java.github.io/)
 
