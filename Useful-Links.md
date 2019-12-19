@@ -12,6 +12,7 @@
 # Community
 
 - [Maintainer meetings](https://wiki.hyperledger.org/display/fabric/Maintainer+Meetings)
+- [RocketChat](https://chat.hyperledger.org/)
 
 # Documentation
 
