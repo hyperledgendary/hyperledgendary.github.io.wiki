@@ -1,7 +1,8 @@
 # Articles
 
 - [Demo of Multi-Channel Network in Hyperledger Fabric](https://medium.com/@kctheservant/demo-of-multi-channel-network-in-hyperledger-fabric-640f7158e2d3) inc. anchor peers
-- [Attribute based Access Control in Hyperledger fabric](https://medium.com/@avinashvazratkar446022/attribute-based-access-control-in-hyperledger-fabric-9ed7d7bf9905) ClientIdentity coming to Java chaincode soon! 
+- [Attribute based Access Control in Hyperledger fabric](https://medium.com/@avinashvazratkar446022/attribute-based-access-control-in-hyperledger-fabric-9ed7d7bf9905)
+- [HyperLedger Fabric - Setting and Testing Raft based Orderer](https://busy.org/@devrajsinghrawat/hyperledger-fabric-setting-and-testing-raft-based-orderer)
 
 # Awesome lists
 
