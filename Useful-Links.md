@@ -7,6 +7,7 @@
 
 - [ampretia](https://github.com/ampretia/awesome-hlfabric-development)
 - [katopz](https://github.com/katopz/awesome-hyperledger-fabric)
+- [skcript](https://github.com/skcript/awesome-hyperledger)
 - [wearetheledger](https://github.com/wearetheledger/awesome-hyperledger-fabric)
 
 # Community
