@@ -55,5 +55,6 @@ Snapshots should all be on the Hyperledger nexus repository, but they aren't all
 ## JSDoc
 
 - [fabric-chaincode-node](https://fabric-shim.github.io/)
-- [fabric-sdk-node](https://fabric-sdk-node.github.io/)
+- [fabric-sdk-node](https://hyperledger.github.io/fabric-sdk-node/) **new**
+   - [fabric-sdk-node](https://fabric-sdk-node.github.io/) *old*
 
