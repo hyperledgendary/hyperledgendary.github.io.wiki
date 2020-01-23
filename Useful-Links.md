@@ -14,6 +14,7 @@
 # Community
 
 - [Maintainer meetings](https://wiki.hyperledger.org/display/fabric/Maintainer+Meetings)
+- [Request For Comments](https://hyperledger.github.io/fabric-rfcs/)
 - [RocketChat](https://chat.hyperledger.org/)
 
 # Documentation
