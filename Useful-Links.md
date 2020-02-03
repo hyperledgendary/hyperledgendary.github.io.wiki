@@ -21,6 +21,13 @@
 
 - [Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/)
 
+# Go
+
+## GoDoc
+
+- [fabric-contract-api-go](https://godoc.org/github.com/hyperledger/fabric-contract-api-go)
+- [fabric-sdk-go](https://godoc.org/github.com/hyperledger/fabric-sdk-go)
+
 # Java
 
 ## JavaDoc
@@ -29,7 +36,8 @@ Unfortunately these are all pretty ad hoc. It would be nice to have [all the Fab
 
 - [fabric-chaincode-java](https://hyperledger.github.io/fabric-chaincode-java/) **new**
    - [fabric-chaincode-java](https://fabric-chaincode-java.github.io/) *old*
-- [fabric-gateway-java](https://fabric-gateway-java.github.io/)
+- [fabric-gateway-java](https://hyperledger.github.io/fabric-gateway-java/) **new**
+   - [fabric-gateway-java](https://fabric-gateway-java.github.io/) *old*
 - [fabric-sdk-java](https://fabric-sdk-java.github.io/)
 
 ## Repositories
@@ -54,7 +62,8 @@ Snapshots should all be on the Hyperledger nexus repository, but they aren't all
 
 ## JSDoc
 
-- [fabric-chaincode-node](https://fabric-shim.github.io/)
+- [fabric-chaincode-node](https://hyperledger.github.io/fabric-chaincode-node/) **new**
+   - [fabric-chaincode-node](https://fabric-shim.github.io/) *old*
 - [fabric-sdk-node](https://hyperledger.github.io/fabric-sdk-node/) **new**
    - [fabric-sdk-node](https://fabric-sdk-node.github.io/) *old*
 
