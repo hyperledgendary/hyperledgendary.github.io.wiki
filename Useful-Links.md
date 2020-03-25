@@ -28,6 +28,10 @@
 - [fabric-contract-api-go](https://godoc.org/github.com/hyperledger/fabric-contract-api-go)
 - [fabric-sdk-go](https://godoc.org/github.com/hyperledger/fabric-sdk-go)
 
+## Repositories
+
+- [fabric-contract-api-go](https://github.com/hyperledger/fabric-contract-api-go)
+
 # Java
 
 ## JavaDoc
