@@ -94,7 +94,7 @@ Create a `chaincode.env` file, making sure the CHAINCODE_ID matches the chaincod
 
 ```
 CHAINCODE_SERVER_ADDRESS=fabcar.example.com:9999
-CHAINCODE_ID=
+CHAINCODE_ID=fabcar:cffa266294278404e5071cb91150d550dc0bf855149908a170b1169d6160004b
 ```
 
 Run the chaincode
@@ -108,7 +108,7 @@ docker run -it --rm -v ${PWD}:/local:ro --name fabcar.example.com --hostname fab
 Approve the chaincode, making sure the CHAINCODE_ID matches the chaincode code package identifier from the install command
 
 ```
-docker exec humboldt.cli peer lifecycle chaincode approveformyorg -o orderer.example.com:7050 --ordererTLSHostnameOverride orderer.example.com --tls true --cafile /etc/hyperledger/fabric/crypto-config/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem --channelID smallchannel --name fabcar --version 1 --sequence 1 --waitForEvent --package-id fabcar:...
+docker exec humboldt.cli peer lifecycle chaincode approveformyorg -o orderer.example.com:7050 --ordererTLSHostnameOverride orderer.example.com --tls true --cafile /etc/hyperledger/fabric/crypto-config/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem --channelID smallchannel --name fabcar --version 1 --sequence 1 --waitForEvent --package-id fabcar:cffa266294278404e5071cb91150d550dc0bf855149908a170b1169d6160004b
 ```
 
 Commit the chaincode
