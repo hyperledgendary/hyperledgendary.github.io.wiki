@@ -144,3 +144,11 @@ docker exec humboldt.cli peer chaincode query -C smallchannel -n fabcar -c '{"fu
 ```
 
 Good luck!
+
+## Clean up
+
+Stop the FabCar chaincode, then teardown the Fabric network
+
+```
+docker-compose -f docker-compose.yaml down --volumes --remove-orphans
+```
