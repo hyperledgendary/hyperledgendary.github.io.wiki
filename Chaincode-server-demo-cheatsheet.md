@@ -117,10 +117,30 @@ Commit the chaincode
 docker exec humboldt.cli peer lifecycle chaincode commit -o orderer.example.com:7050 --tls true --cafile /etc/hyperledger/fabric/crypto-config/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem --channelID smallchannel --name fabcar --version 1 --sequence 1
 ```
 
-## Run a transaction!
+## Run some transactions!
+
+Initialise some cars
+
+```
+docker exec humboldt.cli peer chaincode invoke -o orderer.example.com:7050 --tls true --cafile /etc/hyperledger/fabric/crypto-config/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C smallchannel -n fabcar -c '{"function":"initLedger","Args":[]}'
+```
+
+Query all cars
+
+```
+docker exec humboldt.cli peer chaincode query -C smallchannel -n fabcar -c '{"Args":["queryAllCars"]}'
+```
+
+Create a car
+
+```
+docker exec humboldt.cli peer chaincode invoke -o orderer.example.com:7050 --tls true --cafile /etc/hyperledger/fabric/crypto-config/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C smallchannel -n fabcar -c '{"function":"createCar","Args":["CAR99","Nissan","Leaf","Green","Amy"]}'
+```
+
+Query a car
+
+```
+docker exec humboldt.cli peer chaincode query -C smallchannel -n fabcar -c '{"function":"queryCar","Args":["CAR99"]}'
+```
 
 Good luck!
-
-```
-docker exec humboldt.cli peer chaincode invoke -o orderer.example.com:7050 --tls true --cafile /etc/hyperledger/fabric/crypto-config/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem -C smallchannel -n fabcar -c '{"function":"create_asset","Args":["bond007"]}'
-```
