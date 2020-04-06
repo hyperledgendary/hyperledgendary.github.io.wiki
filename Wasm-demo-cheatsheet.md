@@ -20,7 +20,7 @@ Build the [fabric-dev-networks](https://github.com/hyperledgendary/fabric-dev-ne
 docker build -t hyperledgendary/fabric-tools .
 ```
 
-Build the [fabric-chaincode-wasmrt](https://github.com/hyperledgendary/fabric-chaincode-wasmrt) Wasm chaincode image
+Build the [fabric-chaincode-wasm](https://github.com/hyperledgendary/fabric-chaincode-wasm) Wasm chaincode image
 
 ```
 docker build -t hyperledgendary/fabric-chaincode-wasm .
