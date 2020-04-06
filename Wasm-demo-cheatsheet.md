@@ -98,10 +98,10 @@ CHAINCODE_ID=wasmftw:a5ceee0db53cdb4b50975c2379cc346075697873341af71a7440b5d4d7f
 CHAINCODE_WASM_FILE=/local/fabric_contract.wasm
 ```
 
-Run the chaincode in a directory containing the compiled Wasm contract
+Run the chaincode
 
 ```
-docker run -it --rm -v ${PWD}:/local:ro --name wasmcc.example.com --hostname wasmcc.example.com --env-file chaincode.env --network=small_fabricdev hyperledgendary/fabric-chaincode-wasm
+docker run -it --rm -v ${PWD}/contracts:/local:ro --name wasmcc.example.com --hostname wasmcc.example.com --env-file chaincode.env --network=small_fabricdev hyperledgendary/fabric-chaincode-wasm
 ```
 
 ## Approve and commit the Wasm chaincode
