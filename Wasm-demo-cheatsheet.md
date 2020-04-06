@@ -101,7 +101,7 @@ CHAINCODE_WASM_FILE=/local/fabric_contract.wasm
 Run the chaincode
 
 ```
-docker run -it --rm -v ${PWD}:/local:ro --entrypoint=/go/bin/fabric-chaincode-wasmrt --name wasmcc.example.com --hostname wasmcc.example.com --env-file chaincode.env --network=small_fabricdev hyperledgendary/fabric-chaincode-wasm
+docker run -it --rm -v ${PWD}:/local:ro --name wasmcc.example.com --hostname wasmcc.example.com --env-file chaincode.env --network=small_fabricdev hyperledgendary/fabric-chaincode-wasm
 ```
 
 ## Approve and commit the Wasm chaincode
