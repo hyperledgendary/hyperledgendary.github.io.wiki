@@ -16,6 +16,10 @@ Need to think about/open Jira issues for:
 
 Create a `RELEASING.md` file in each repo? i.e. similar to `CONTRIBUTORS.md` and `CONTRIBUTING.md` convention.
 
+## Existing documentation
+
+- [Fabric-Chaincode-Java Release Playbook](https://dev.azure.com/Hyperledger/Fabric-Chaincode-Java/_wiki/wikis/Fabric-Chaincode-Java.wiki/1/Fabric-Chaincode-Java-Release-Playbook)
+
 ## Previous releases
 
 Jiras for previous releases for some background
