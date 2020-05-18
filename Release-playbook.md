@@ -14,6 +14,11 @@ Need to think about/open Jira issues for:
   - required before each release
   - could trigger a release
 
+Other resources which might be useful:
+
+- [keep a changelog](https://keepachangelog.com/en/1.0.0/)
+  - Don’t let your friends dump git logs into changelogs
+
 ## Previous releases
 
 Jiras for previous releases for some background
