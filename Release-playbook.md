@@ -18,6 +18,15 @@ Need to think about/open Jira issues for:
 
 Jiras for previous releases for some background
 
-- [Version 2.1 Chaincode Node Patch Release](https://jira.hyperledger.org/browse/FABCN-402)
-- [Release 2.1 Chaincode Java Patch](https://jira.hyperledger.org/browse/FABCJ-286)
+- Chaincode/Contract go?
+- Chaincode node
+  - [Release v2.0.0 chaincode-node](https://jira.hyperledger.org/browse/FABCN-377)
+  - [Release v2.1.0](https://jira.hyperledger.org/browse/FABCN-391)
+  - [Version 2.1 Chaincode Node Patch Release](https://jira.hyperledger.org/browse/FABCN-402)
+- Chaincode java
+  - [Release v2.0.0 chaincode-java](https://jira.hyperledger.org/browse/FABCJ-273)
+  - [Release 2.1 Chaincode Java Patch](https://jira.hyperledger.org/browse/FABCJ-286)
+- Client SDK go?
+- Client SDK node?
+- Client SDK java?
 
