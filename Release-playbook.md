@@ -14,10 +14,7 @@ Need to think about/open Jira issues for:
   - required before each release
   - could trigger a release
 
-Other resources which might be useful:
-
-- [keep a changelog](https://keepachangelog.com/en/1.0.0/)
-  - Don’t let your friends dump git logs into changelogs
+Create a `RELEASING.md` file in each repo? i.e. similar to `CONTRIBUTORS.md` and `CONTRIBUTING.md` convention.
 
 ## Previous releases
 
@@ -35,3 +32,9 @@ Jiras for previous releases for some background
 - Client SDK node?
 - Client SDK java?
 
+## Links
+
+Other resources which might be useful:
+
+- [keep a changelog](https://keepachangelog.com/en/1.0.0/)
+  - Don’t let your friends dump git logs into changelogs
