@@ -32,6 +32,10 @@ Jiras for previous releases for some background
 - Client SDK node?
 - Client SDK java?
 
+## Example release documentation
+
+- [Leaflet](https://github.com/Leaflet/Leaflet/blob/master/RELEASE.md)
+
 ## Links
 
 Other resources which might be useful:
