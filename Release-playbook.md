@@ -20,6 +20,7 @@ Create a `RELEASING.md` file in each repo? i.e. similar to `CONTRIBUTORS.md` and
 
 - [Fabric-Chaincode-Java Release Playbook](https://dev.azure.com/Hyperledger/Fabric-Chaincode-Java/_wiki/wikis/Fabric-Chaincode-Java.wiki/1/Fabric-Chaincode-Java-Release-Playbook)
 - [Fabric-Chaincode-Node Release Process](https://dev.azure.com/Hyperledger/Fabric-Chaincode-Node/_wiki/wikis/Fabric-Chaincode-Node.wiki/2/Release-Process)
+- [Java SDK Release Process Document](https://github.com/hyperledger/fabric-sdk-java/blob/master/docs/java_sdk_release.md)
 
 ## Previous releases
 
