@@ -13,6 +13,7 @@ Need to think about/open Jira issues for:
 - vulnerability scans for each repo, i.e.
   - required before each release
   - could trigger a release
+- do we prefer to checkpoint at the end of each sprint to see if we do or don’t want to push out a release? (Mark)
 
 Create a `RELEASING.md` file in each repo? i.e. similar to `CONTRIBUTORS.md` and `CONTRIBUTING.md` convention.
 
