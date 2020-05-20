@@ -14,6 +14,9 @@ Need to think about/open Jira issues for:
   - required before each release
   - could trigger a release
 - do we prefer to checkpoint at the end of each sprint to see if we do or don’t want to push out a release? (Mark)
+- Making improvements to release process
+  - automating post-release version bumps
+  - removing other manual steps?
 
 Create a `RELEASING.md` file in each repo? i.e. similar to `CONTRIBUTORS.md` and `CONTRIBUTING.md` convention.
 
