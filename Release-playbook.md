@@ -45,6 +45,7 @@ Jiras for previous releases for some background
 ## Example release documentation
 
 - [Leaflet](https://github.com/Leaflet/Leaflet/blob/master/RELEASE.md)
+- [U.S. Web Design System](https://github.com/uswds/uswds/wiki/Release-process)
 
 ## Links
 
