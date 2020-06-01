@@ -18,7 +18,7 @@ Need to think about/open Jira issues for:
   - automating post-release version bumps
   - removing other manual steps?
 
-Create a `RELEASING.md` file in each repo? i.e. similar to `CONTRIBUTORS.md` and `CONTRIBUTING.md` convention.
+Create a `RELEASING.md` file in each repo? i.e. similar to `CONTRIBUTORS.md` and `CONTRIBUTING.md` convention. Update `CONTRIBUTING.md` to explain branching model and link to the releasing guide.
 
 ## Existing documentation
 
