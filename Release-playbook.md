@@ -3,9 +3,13 @@ Rough notes for releasing programming model related Hyperledger Fabric projects
 Need to think about/open Jira issues for:
 
 - document release process in each repo (see below)
-  - chaincode go/java/node
-  - client sdk go(?)/java/node
-  - others?
+  - https://jira.hyperledger.org/browse/FABCJ-290
+  - https://jira.hyperledger.org/browse/FABCN-422
+  - https://jira.hyperledger.org/browse/FABN-1591
+  - https://jira.hyperledger.org/browse/FABJ-522
+  - https://jira.hyperledger.org/browse/FABCAG-30
+  - https://jira.hyperledger.org/browse/FGJ-88
+  - others? (chaincode/sdk Go?)
 - decide when to release, e.g. should the trigger be
   - a regular release schedule (assuming there is something to release)
   - only to stay in sync with core Fabric
