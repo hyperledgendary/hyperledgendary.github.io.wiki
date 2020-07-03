@@ -2,7 +2,7 @@ Rough notes for releasing programming model related Hyperledger Fabric projects
 
 Need to think about/open Jira issues for:
 
-- document release process in each repo
+- document release process in each repo (see below)
   - chaincode go/java/node
   - client sdk go(?)/java/node
   - others?
@@ -10,10 +10,10 @@ Need to think about/open Jira issues for:
   - a regular release schedule (assuming there is something to release)
   - only to stay in sync with core Fabric
   - based on the number/severity of commits since the last release
+  - do we prefer to checkpoint at the end of each sprint to see if we do or don’t want to push out a release? (Mark)
 - vulnerability scans for each repo, i.e.
   - required before each release
   - could trigger a release
-- do we prefer to checkpoint at the end of each sprint to see if we do or don’t want to push out a release? (Mark)
 - Making improvements to release process
   - automating post-release version bumps
   - removing other manual steps?
