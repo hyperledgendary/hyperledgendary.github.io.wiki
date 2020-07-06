@@ -21,6 +21,7 @@
 # Documentation
 
 - [Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/)
+- [Internals Documentation](https://ibm.github.io/hlf-internals/)
 
 # Go
 
