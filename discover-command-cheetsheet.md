@@ -35,3 +35,11 @@ Display details of TLS certificate of first orderer
 ```
 discover --configFile discover.yaml config --channel mychannel --server localhost:7051 | jq -r '.msps[.orderers | keys | .[0]].root_certs[0]' | base64 --decode | openssl x509 -text -noout
 ```
+
+## Getting initial config (tbc)
+
+Get peer TLS CA cert from connection profile
+
+```
+cat connection.json | jq -r '.peers[.organizations[.client.organization].peers[0]].tlsCACerts.pem'
+```
