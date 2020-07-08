@@ -63,6 +63,7 @@ Snapshots should all be on the Hyperledger nexus repository, but they aren't all
 # Examples
 
 - [Ampretia Fabric examples](https://github.com/ampretia/fabric-application-examples)
+- [Serverless functions](https://github.com/IBM/ibm-cloud-functions-serverless-blockchain)
 
 # NodeJS
 
