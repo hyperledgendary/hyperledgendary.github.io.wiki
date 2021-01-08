@@ -9,6 +9,7 @@ Need to think about/open Jira issues for:
   - [ ] https://jira.hyperledger.org/browse/FABJ-522
   - [x] https://jira.hyperledger.org/browse/FABCAG-30
   - [ ] https://jira.hyperledger.org/browse/FGJ-88
+  - [ ] Fabric Gateway Release process
   - others? (chaincode/sdk Go?)
 - decide when to release, e.g. should the trigger be
   - a regular release schedule (assuming there is something to release)
@@ -29,7 +30,6 @@ Create a `RELEASING.md` file in each repo? i.e. similar to `CONTRIBUTORS.md` and
 - [Fabric-Chaincode-Java Release Playbook](https://dev.azure.com/Hyperledger/Fabric-Chaincode-Java/_wiki/wikis/Fabric-Chaincode-Java.wiki/1/Fabric-Chaincode-Java-Release-Playbook)
 - [Fabric-Chaincode-Node Release Process](https://dev.azure.com/Hyperledger/Fabric-Chaincode-Node/_wiki/wikis/Fabric-Chaincode-Node.wiki/2/Release-Process)
 - [Java SDK Release Process Document](https://github.com/hyperledger/fabric-sdk-java/blob/master/docs/java_sdk_release.md)
-- [Node SDK Release Process Document](https://github.com/hyperledger/fabric-sdk-node/blob/master/docs/node_sdk_release.md)
 
 ## Previous releases
 
