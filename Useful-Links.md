@@ -7,6 +7,7 @@
 - [HyperLedger Fabric - Setting and Testing Raft based Orderer](https://busy.org/@devrajsinghrawat/hyperledger-fabric-setting-and-testing-raft-based-orderer)
 - [Setting Up the External Chaincode Builder and Launcher in Hyperledger Fabric 2.0](https://medium.com/@robinklemens/setting-up-the-external-chaincode-builder-and-launcher-in-hyperledger-fabric-2-0-b17f43a3d8ed)
 - [Getting Contract Logs from IBM Blockchain Platform](https://proterra.me.uk/nx01/programming/2020/07/08/238/)
+- [How to implement Hyperledger Fabric External Chaincodes within a Kubernetes cluster](https://dev.to/vanitas92/how-to-implement-hyperledger-fabric-external-chaincodes-within-a-kubernetes-cluster-34de)
 
 # Awesome lists
 
