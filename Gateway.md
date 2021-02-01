@@ -1,0 +1,1 @@
+Rough notes for [Gateway](https://github.com/hyperledger/fabric-gateway) development
