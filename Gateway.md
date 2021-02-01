@@ -28,7 +28,7 @@ With the latest Fabric code, create all the required binaries and configuration 
 make "release/linux-amd64"
 mkdir -p "release/linux-amd64/config"
 cp sampleconfig/*yaml "release/linux-amd64/config"
-curl -sSL https://github.com/hyperledger/fabric-ca/releases/download/v1.4.9/hyperledger-fabric-ca-linux-amd64-1.4.9.tar.gz | tar xzf - -C "release/linux-amd64/config"
+curl -sSL https://github.com/hyperledger/fabric-ca/releases/download/v1.4.9/hyperledger-fabric-ca-linux-amd64-1.4.9.tar.gz | tar xzf - -C "release/linux-amd64"
 ```
 
 Update the `core.yaml` file to enable the Gateway. The `ledger.snapshots.rootDir` setting also needs to be updated to `/opt/microfab/data/snapshots` to work in microfab. Edit the file manually, or us the following yq command:
