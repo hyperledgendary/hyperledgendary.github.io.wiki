@@ -63,6 +63,12 @@ Start microfab:
 docker run --name microfab --rm -v ${PWD}/release/linux-amd64:/opt/fabric -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
 ```
 
+Follow the peer logs:
+
+```
+docker exec -it microfab /bin/tail -f /opt/microfab/data/peer-sampleorg/logs/peer.log
+```
+
 Or for moar orgs...
 
 ```
@@ -95,3 +101,6 @@ export MICROFAB_CONFIG='{
 }'
 ```
 
+To be continued...
+
+- how to connect a gateway client!
