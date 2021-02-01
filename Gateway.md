@@ -37,7 +37,27 @@ Update the `core.yaml` file to enable the Gateway. The `ledger.snapshots.rootDir
 docker run --rm -v "${PWD}/release/linux-amd64/config":/workdir mikefarah/yq eval '.peer.gateway.enabled = true | .ledger.snapshots.rootDir = "/opt/microfab/data/snapshots"' --inplace core.yaml
 ```
 
-Set the `MICROFAB_CONFIG` environment variable and start microfab:
+Set the `MICROFAB_CONFIG` environment variable:
+
+```
+export MICROFAB_CONFIG='{
+    "endorsing_organizations":[
+        {
+            "name": "SampleOrg"
+        }
+    ],
+    "channels":[
+        {
+            "name": "mychannel",
+            "endorsing_organizations":[
+                "SampleOrg"
+            ]
+        }
+    ]
+}'
+```
+
+Start microfab:
 
 ```
 docker run --name microfab --rm -v ${PWD}/release/linux-amd64:/opt/fabric -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
