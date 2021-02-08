@@ -20,6 +20,8 @@ docker run --rm -v "${PWD}":/workdir mikefarah/yq eval '.peer.gateway.enabled = 
 
 [microfab](https://github.com/IBM-Blockchain/microfab) is the containerized Hyperledger Fabric runtime which is used in the [IBP VSCode extension](https://github.com/IBM-Blockchain/blockchain-vscode-extension), which is a nice option for running a lightweight Gateway development environment.
 
+### Build latest Fabric binaries
+
 There are currently no Fabric releases which includes Gateway support so you'll need to build the latest Fabric binaries.
 
 With the latest Fabric code, create all the required binaries and configuration files by running the following commands:
@@ -31,11 +33,15 @@ cp sampleconfig/*yaml "release/linux-amd64/config"
 curl -sSL https://github.com/hyperledger/fabric-ca/releases/download/v1.4.9/hyperledger-fabric-ca-linux-amd64-1.4.9.tar.gz | tar xzf - -C "release/linux-amd64"
 ```
 
+### Update configuration 
+
 Update the `core.yaml` file to enable the Gateway. The `ledger.snapshots.rootDir` setting also needs to be updated to `/opt/microfab/data/snapshots` to work in microfab. Edit the file manually, or us the following yq command:
  
 ```
 docker run --rm -v "${PWD}/release/linux-amd64/config":/workdir mikefarah/yq eval '.peer.gateway.enabled = true | .ledger.snapshots.rootDir = "/opt/microfab/data/snapshots"' --inplace core.yaml
 ```
+
+### Start microfab
 
 Set the `MICROFAB_CONFIG` environment variable:
 
@@ -60,14 +66,38 @@ export MICROFAB_CONFIG='{
 Start microfab:
 
 ```
-docker run --name microfab --rm -v ${PWD}/release/linux-amd64:/opt/fabric -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
+docker run --name microfab --rm -v ${PWD}/chaincode:/chaincode:ro -v ${PWD}/release/linux-amd64:/opt/fabric:ro -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
 ```
 
-Follow the peer logs:
+**Tip:** you can follow the peer logs in another terminal using:
 
 ```
 docker exec -it microfab /bin/tail -f /opt/microfab/data/peer-sampleorg/logs/peer.log
 ```
+
+### Running peer commands
+
+Create an environment file for the admin identity you want to use. For example, `admin-sampleorg.env`:
+
+```
+CORE_PEER_LOCALMSPID=SampleOrgMSP
+CORE_PEER_MSPCONFIGPATH=/opt/microfab/data/admin-sampleorg
+CORE_PEER_ADDRESS=sampleorgpeer-api.127-0-0-1.nip.io:8080
+```
+
+Then run peer commands using this environment file. For example:
+
+```
+docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer channel list
+```
+
+### Deploy chaincode
+
+```
+docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer lifecycle chaincode install /chaincode/fabcar.tgz
+```
+
+### Miscellaneous
 
 Or for moar orgs...
 
