@@ -66,7 +66,7 @@ export MICROFAB_CONFIG='{
 Start microfab:
 
 ```
-docker run --name microfab --rm -v ${PWD}/chaincode:/chaincode:ro -v ${PWD}/release/linux-amd64:/opt/fabric:ro -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
+docker run --name microfab --rm -v ${HOME}/chaincode:/chaincode:ro -v ${PWD}/release/linux-amd64:/opt/fabric:ro -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
 ```
 
 **Tip:** you can follow the peer logs in another terminal using:
@@ -93,7 +93,7 @@ docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer cha
 
 ### Deploy chaincode
 
-Install the chaincode package (assumes you already have a `fabcar.tgz` package in the `chaincode` directory):
+Install the chaincode package (assumes you already have a `fabcar.tgz` package in the `~/chaincode` directory):
 
 ```
 docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer lifecycle chaincode install /chaincode/fabcar.tgz
