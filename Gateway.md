@@ -93,8 +93,54 @@ docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer cha
 
 ### Deploy chaincode
 
+Install the chaincode package (assumes you already have a `fabcar.tgz` package in the `chaincode` directory):
+
 ```
 docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer lifecycle chaincode install /chaincode/fabcar.tgz
+```
+
+Keep the output from this command for the next step by setting an environment variable:
+
+```
+export PACKAGE_ID=fabcar:...
+```
+
+Approve the chaincode:
+
+```
+docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer lifecycle chaincode approveformyorg -o orderer-api.127-0-0-1.nip.io:8080 --channelID mychannel --name fabcar --version 1 --sequence 1 --waitForEvent --package-id ${PACKAGE_ID}
+```
+
+Commit the chaincode:
+
+```
+docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer lifecycle chaincode commit -o orderer-api.127-0-0-1.nip.io:8080 --channelID mychannel --name fabcar --version 1 --sequence 1
+```
+
+### Run transactions
+
+Create some cars:
+
+```
+docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer chaincode invoke -o orderer-api.127-0-0-1.nip.io:8080 --channelID mychannel -n fabcar -c '{"function":"InitLedger","Args":[]}'
+```
+
+Query all cars:
+
+```
+docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer chaincode query  -o orderer-api.127-0-0-1.nip.io:8080 --channelID mychannel -n fabcar -c '{"function":"QueryAllCars","Args":[]}'
+```
+
+Create a car:
+
+```
+docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer chaincode invoke -o orderer-api.127-0-0-1.nip.io:8080 --channelID mychannel -n fabcar -c '{"function":"CreateCar","Args":["CAR99","Nissan","Leaf","Green","Morag"]}'
+```
+
+Query a car:
+
+```
+docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer chaincode query  -o orderer-api.127-0-0-1.nip.io:8080 --channelID mychannel -n fabcar -c '{"function":"QueryCar","Args":["CAR99"]}'
 ```
 
 ### Miscellaneous
