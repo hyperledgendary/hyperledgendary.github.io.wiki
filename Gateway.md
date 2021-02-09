@@ -143,9 +143,13 @@ Query a car:
 docker exec -it --env-file admin-sampleorg.env microfab /opt/fabric/bin/peer chaincode query  -o orderer-api.127-0-0-1.nip.io:8080 --channelID mychannel -n fabcar -c '{"function":"QueryCar","Args":["CAR99"]}'
 ```
 
+### Use the Gateway!
+
+See [hlf-gateway-sample-go](https://github.com/jt-nti/hlf-gateway-sample-go) for a simple Gateway client sample.
+
 ### Miscellaneous
 
-Or for moar orgs...
+For moar orgs...
 
 ```
 export MICROFAB_CONFIG='{
@@ -176,7 +180,3 @@ export MICROFAB_CONFIG='{
     "capability_level":"V2_0"
 }'
 ```
-
-To be continued...
-
-- how to connect a gateway client!
