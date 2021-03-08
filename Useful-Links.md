@@ -9,6 +9,11 @@
 - [Getting Contract Logs from IBM Blockchain Platform](https://proterra.me.uk/nx01/programming/2020/07/08/238/)
 - [How to implement Hyperledger Fabric External Chaincodes within a Kubernetes cluster](https://dev.to/vanitas92/how-to-implement-hyperledger-fabric-external-chaincodes-within-a-kubernetes-cluster-34de)
 
+# Artifactory
+
+- [docker images](https://hyperledger-fabric.jfrog.io/ui/repos/tree/General/fabric)
+- [binaries](https://hyperledger-fabric.jfrog.io/ui/repos/tree/General/fabric-binaries)
+
 # Awesome lists
 
 - [ampretia](https://github.com/ampretia/awesome-hlfabric-development)
