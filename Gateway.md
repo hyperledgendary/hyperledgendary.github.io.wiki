@@ -22,7 +22,7 @@ docker run --rm -v "${PWD}":/workdir mikefarah/yq eval '.peer.gateway.enabled = 
 
 ### Fabric binaries
 
-Microfab does not use a Fabric release which includes Gateway support so you'll need either need to download recent Fabric binaries or build the Fabric binaries yourself for the very latest changes.
+Microfab does not use a Fabric release which includes Gateway support so you'll either need to download the most recent build of the Fabric binaries, or build the Fabric binaries yourself for the very latest changes.
 
 #### Download Fabric binaries
 
