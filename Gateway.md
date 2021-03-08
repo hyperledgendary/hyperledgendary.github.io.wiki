@@ -35,7 +35,7 @@ curl -sSL https://github.com/hyperledger/fabric-ca/releases/download/v1.4.9/hype
 
 ### Update configuration 
 
-Update the `core.yaml` file to enable the Gateway. The `ledger.snapshots.rootDir` setting also needs to be updated to `/opt/microfab/data/snapshots` to work in microfab. Edit the file manually, or us the following yq command:
+Update the `core.yaml` file to enable the Gateway. The `ledger.snapshots.rootDir` setting also needs to be updated to `/opt/microfab/data/snapshots` to work in microfab. Edit the file manually, or use the following yq command:
  
 ```
 docker run --rm -v "${PWD}/release/linux-amd64/config":/workdir mikefarah/yq eval '.peer.gateway.enabled = true | .ledger.snapshots.rootDir = "/opt/microfab/data/snapshots"' --inplace core.yaml
@@ -80,9 +80,11 @@ docker exec -it microfab /bin/tail -f /opt/microfab/data/peer-sampleorg/logs/pee
 Create an environment file for the admin identity you want to use. For example, `admin-sampleorg.env`:
 
 ```
+cat << ADMIN-SAMPLEORG-ENV-EOF > admin-sampleorg.env
 CORE_PEER_LOCALMSPID=SampleOrgMSP
 CORE_PEER_MSPCONFIGPATH=/opt/microfab/data/admin-sampleorg
 CORE_PEER_ADDRESS=sampleorgpeer-api.127-0-0-1.nip.io:8080
+ADMIN-SAMPLEORG-ENV-EOF
 ```
 
 Then run peer commands using this environment file. For example:
