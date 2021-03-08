@@ -20,11 +20,23 @@ docker run --rm -v "${PWD}":/workdir mikefarah/yq eval '.peer.gateway.enabled = 
 
 [microfab](https://github.com/IBM-Blockchain/microfab) is the containerized Hyperledger Fabric runtime which is used in the [IBP VSCode extension](https://github.com/IBM-Blockchain/blockchain-vscode-extension), which is a nice option for running a lightweight Gateway development environment.
 
-### Build latest Fabric binaries
+### Fabric binaries
 
-There are currently no Fabric releases which includes Gateway support so you'll need to build the latest Fabric binaries.
+Microfab does not use a Fabric release which includes Gateway support so you'll need either need to download recent Fabric binaries or build the Fabric binaries yourself for the very latest changes.
 
-With the latest Fabric code, create all the required binaries and configuration files by running the following commands:
+#### Download Fabric binaries
+
+Download the required binaries to a suitable directory with the following commands:
+
+```
+mkdir -p "release/linux-amd64"
+curl -sSL https://hyperledger-fabric.jfrog.io/artifactory/fabric-binaries/hyperledger-fabric-linux-amd64-latest.tar.gz | tar xzf - -C "release/linux-amd64"
+curl -sSL https://github.com/hyperledger/fabric-ca/releases/download/v1.4.9/hyperledger-fabric-ca-linux-amd64-1.4.9.tar.gz | tar xzf - -C "release/linux-amd64"
+```
+
+#### Build Fabric binaries
+
+With the latest Fabric code from GitHub, create all the required binaries and configuration files by running the following commands:
 
 ```
 make "release/linux-amd64"
