@@ -1,2 +1,3 @@
 - [Conga comics](https://congacomic.github.io)
 - [Useful links](https://github.com/hyperledgendary/hyperledgendary.github.io/wiki/Useful-Links)
+- [Release dashboard](https://hyperledgendary.github.io/release-dashboard/)
