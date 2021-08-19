@@ -60,52 +60,25 @@ return pb.Response{
 }
 }
 ```
+CM = ChaincodeMessage
+R = Reponse
 
 
-(CM = chaincode message.type
+|                | go                                   | java         | node         |
+| -------------- | ------------------------------------ | ------------ | ------------ |
+| TX Invoked OK  | CM.Type=COMPLETED                    | CM=COMPLETED | CM=COMPLETED |
+|                | CM.Payload=R.Status=OK               |              |              |
+|                | CM.Payload=R.Payload=TX return value |              |              |
+|                | CM.Payload=R.Message=unset           |              |              |
+|                |                                      |              |              |
+| TX Invoked ERR | CM.Type=COMPLETED                    |              |              |
+|                | CM.Payload=R.status=ERROR            |              |              |
+|                | CM.PayloadR.Payload=unset            |              |              |
+|                | CM.PayloadR.Message=string           |              |              |
+|                |                                      |              |              |
+| PANIC          | CM.Type=ERROR                        |
+|                | CM.Payload=[]bytes(err)              | 
 
-
-|   | go | java | node |
-| -- | -- | -- | -- |
-	
-go
-	
-java
-	
-node
-
-
-Tx invoked success
-	
-CM=COMPLETED
-	
-CM=COMPLETED
-	
-CM=COMPLETED
-
-
-
-
-	
-
-
-	
-
-
-	
-
-
-
-
-
-
-	
-
-
-	
-
-
-	
 
 
 
