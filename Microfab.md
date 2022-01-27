@@ -164,3 +164,38 @@ Explore microfab container:
 docker exec -it -w /home/ibp-user /microfab /bin/sh
 ```
 
+## Unstable fabric
+
+It is also possible to run microfab with the latest Fabric binaries.
+
+Build the latest binaries in the fabric repo...
+
+```
+TARGET=linux-amd64 RELEASE=unstable ./ci/scripts/create_binary_package.sh
+```
+
+This should create a `hyperledger-fabric-linux-amd64-unstable.tar.gz` file (and cause a mess because the script moves things!)
+
+Untar the contents in a `fabric-unstable` directory where you want to run microfab.
+
+Add a suitable ca release to the `fabric-unstable` directory...
+
+```
+curl -sSL https://github.com/hyperledger/fabric-ca/releases/download/v1.5.2/hyperledger-fabric-ca-linux-amd64-1.5.2.tar.gz | tar xzf - -C ${PWD}/fabric-unstable
+```
+
+Edit the `core.yaml` file...
+
+```
+ledger:
+  # ...
+  snapshots:
+    # Path on the file system where peer will store ledger snapshots
+    rootDir: /opt/microfab/data/snapshots
+```
+
+Set the `MICROFAB_CONFIG` environment variable and start microfab with...
+
+```
+docker run --name microfab -d --rm -v ${HOME}/fabric-samples/asset-transfer-basic:/chaincode:ro -v ${PWD}/fabric-unstable:/opt/fabric:ro -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
+```
